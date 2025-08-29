@@ -52,7 +52,7 @@ Generated Summary:
 Laxmi Kant is planning to send Tom on a business trip first. 
 He did excellent last quarter and will be assigned a new project once he returns.
 
-### 🚧 Limitations
+## 🚧 Limitations
 
 - Sentiment Analysis: struggles with sarcasm and irony.
 
@@ -60,7 +60,7 @@ He did excellent last quarter and will be assigned a new project once he returns
 
 - Domain shift: models trained on one domain generalize less effectively to others.
 
-### 👥 Authors
+## 👥 Authors
 
 - Marco Barbarella
 
